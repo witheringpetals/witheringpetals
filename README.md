@@ -12,7 +12,6 @@
 <img width="1200" height="72" alt="tumblr_4ec8eeda201a2fabfa19681c6b9d3a6a_93d448cd_1280" src="https://github.com/user-attachments/assets/940a9ff7-21e5-433c-a621-bc0b3ca06d90" />
 
 <img width="2048"  alt="tumblr_1bcded30f0b5c9cbf69a992558132ce3_5c75da98_2048" src="https://github.com/user-attachments/assets/afb0dc3c-2bb1-4c79-ad47-cc56be78fe3f" />
-<img width="2048"  alt="tumblr_1bcded30f0b5c9cbf69a992558132ce3_5c75da98_2048 (8)" src="https://github.com/user-attachments/assets/b07f6067-9745-4276-b532-870db97dd933" />
 
 
 <p align="center"> $\color{#1871c5}{\text{𝕌ℝ𝔾𝔼ℕ𝕋  |  Read For Awareness .}}$ </p>
@@ -36,6 +35,7 @@
   <a href="https://github.com/daggerstruckmage">daggerstruckmage</a>
 </p>
 
+<table>
 <p align="center"><img width="275" height="21" alt="image" src="https://github.com/user-attachments/assets/05364e17-af84-47a1-ab07-a8d43f0da4c5" /></p>
 <p align="center"><img width="458" height="81" alt="image" src="https://github.com/user-attachments/assets/8f178c82-689a-4588-b5bf-18a1f02f4a3c" /></p>
 <p align="center"><img width="258" height="24" alt="Screenshot 2026-11-08 10 22 28 AM" src="https://github.com/user-attachments/assets/8b36f37d-46ee-4385-b1db-d03076c98f29" /></p>
@@ -53,7 +53,7 @@
 
 <p align="center"> <img width="302" height="22" alt="Screenshot 2026-09-07 10 34 32 PM" src="https://github.com/user-attachments/assets/01608a51-67ad-44d8-a72c-02f55c67384a" /> </p>
 
-
+</table>
 <p align="center"> $\color{#1871c5}{\text{"Me and Silly-Vanilly are quite appreciative of the rewards and titles, thank you~!"}}$ </p>
 
 
