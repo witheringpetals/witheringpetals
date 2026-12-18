@@ -1,3 +1,6 @@
+<p align="center"> <img width="2880" height="1672" alt="comic" src="https://github.com/user-attachments/assets/f0e27512-68ba-4e0a-b18c-a369547b0ed4" /> </p>
+
+
 <p align="center">
   <a href="https://decomytree.net/t/xQjiXr">decormytree</a>
 </p>
